@@ -1,0 +1,5 @@
+name: agent_hq_dashboard
+title: Agent HQ dashboard
+description: Build a personal Agent HQ Space in Muse that tracks the user's agents, chats, and scheduled jobs in Needs You, Running, Scheduled, Queued, and Done lanes, with a timeline tab, per-item controls, and refresh on open.
+category: "Work and knowledge"
+include_in_prompt: false
