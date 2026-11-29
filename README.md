@@ -8,6 +8,16 @@ Agent HQ started as a Space inside Muse. This repo is its harness-agnostic home:
 
 Every agent harness keeps its state in a different place, so "is my agent still working, and on what?" has no single answer. Agent HQ defines one snapshot format (see `spec/SPEC.md`, section 3) that any collector can emit: sessions in lanes (Needs You, Running, Scheduled, Queued, Done), a primary-agent status tile, a work queue, and timeline events with real start and end times. Anything that can produce that JSON can feed the dashboard, with no LLM in the loop for the mechanical layer.
 
+## Screenshots
+
+Demo data only — a fictional workspace, seeded into a throwaway demo instance. No real data appears in these captures.
+
+![Agent HQ board, desktop](docs/images/board-desktop.png)
+
+![Agent HQ timeline, 24 hour lookback with Now at the right edge](docs/images/timeline-desktop.png)
+
+![Agent HQ board, iPhone](docs/images/board-iphone.png)
+
 ## Use it with Muse today
 
 1. Copy the `muse-skill/` folder into your Muse custom skills folder as `~/workspace/custom-skills/agent_hq_dashboard/` (the folder must contain `SKILL.md` and `skill.yaml` at its top level).
