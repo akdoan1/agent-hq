@@ -49,8 +49,11 @@ Build and maintain a Space that shows the user's agents, side chats, and schedul
 - Check the timeline at phone width and confirm the axis labels sit inside the chart, running bars reach the Now edge, and timeless items sit under the off-clock heading instead of a guessed position.
 
 - Verify the whole Space at 390px wide, confirm zero horizontal overflow, 44px controls, and sheets that cap at 92dvh with a sticky action footer and safe-area padding.
+- Check Recently Done: the first card is the completed item with the latest recorded completion time, untimestamped items sit after timestamped ones, and with more than 10 completed items the lane pages at 10 per page with a total count, a page indicator, and Previous and Next controls that disable at the ends.
 
 - Test the primary-agent tile with a stale running phase and confirm it falls back to the idle view instead of showing an elapsed longer than 15 minutes.
+
+- Check Recently Done with more than 10 completed items: the first item has the latest grounded completion time, later pages continue in newest-first order, and the pagination footer reports the matching total and page count without overflowing at 390px wide.
 
 - Report what you verified, what is still seeded or unpopulated, and the snapshot time, in plain words.
 
